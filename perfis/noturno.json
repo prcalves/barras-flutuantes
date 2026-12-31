@@ -1,0 +1,61 @@
+{
+ "nome": "Noturno",
+ "descricao": "Escuro e discreto, de ponta a ponta",
+ "formato": 1,
+ "ajustes": {
+  "geral": {
+   "cores-automaticas": "false",
+   "cores-automaticas-barras": "true",
+   "cores-automaticas-linhas": "true"
+  },
+  "topo": {
+   "largura-automatica": "false",
+   "largura": "100",
+   "altura": "32",
+   "margem": "0",
+   "raio": "0",
+   "opacidade": "92",
+   "desfoque": "0",
+   "fundo-claro": "'#eceef1'",
+   "texto-claro": "'#1b1e24'",
+   "fundo-escuro": "'#0d0f14'",
+   "texto-escuro": "'#e6e9ef'"
+  },
+  "dock": {
+   "largura-automatica": "true",
+   "largura": "70",
+   "altura": "54",
+   "margem": "8",
+   "raio": "14",
+   "opacidade": "92",
+   "desfoque": "0",
+   "fundo-claro": "'#eceef1'",
+   "texto-claro": "'#1b1e24'",
+   "fundo-escuro": "'#0d0f14'",
+   "texto-escuro": "'#e6e9ef'"
+  },
+  "linhas": {
+   "contorno": "true",
+   "contorno-espessura": "1",
+   "separador-lancador": "true",
+   "separador-abertos": "true",
+   "separador-estado": "true",
+   "separador-espessura": "1",
+   "gradiente": "true",
+   "angulo": "0",
+   "opacidade": "70",
+   "translucidez": "0",
+   "sombra": "false",
+   "cor1-claro": "'#9aa3b2'",
+   "cor2-claro": "'#c5ccd8'",
+   "cor1-escuro": "'#3a4252'",
+   "cor2-escuro": "'#6b7689'"
+  },
+  "icones": {
+   "estilo": "'original'",
+   "lancador": "'quadrados'",
+   "lancador-tamanho": "45",
+   "lancador-cor-propria": "false"
+  }
+ }
+}

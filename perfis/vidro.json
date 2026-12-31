@@ -1,0 +1,61 @@
+{
+ "nome": "Vidro",
+ "descricao": "Transparente, com bastante desfoque",
+ "formato": 1,
+ "ajustes": {
+  "geral": {
+   "cores-automaticas": "false",
+   "cores-automaticas-barras": "true",
+   "cores-automaticas-linhas": "true"
+  },
+  "topo": {
+   "largura-automatica": "false",
+   "largura": "98",
+   "altura": "34",
+   "margem": "6",
+   "raio": "17",
+   "opacidade": "18",
+   "desfoque": "70",
+   "fundo-claro": "'#ffffff'",
+   "texto-claro": "'#16181d'",
+   "fundo-escuro": "'#8fa3bf'",
+   "texto-escuro": "'#ffffff'"
+  },
+  "dock": {
+   "largura-automatica": "true",
+   "largura": "70",
+   "altura": "60",
+   "margem": "10",
+   "raio": "30",
+   "opacidade": "18",
+   "desfoque": "70",
+   "fundo-claro": "'#ffffff'",
+   "texto-claro": "'#16181d'",
+   "fundo-escuro": "'#8fa3bf'",
+   "texto-escuro": "'#ffffff'"
+  },
+  "linhas": {
+   "contorno": "true",
+   "contorno-espessura": "1",
+   "separador-lancador": "false",
+   "separador-abertos": "false",
+   "separador-estado": "false",
+   "separador-espessura": "1",
+   "gradiente": "true",
+   "angulo": "90",
+   "opacidade": "60",
+   "translucidez": "0",
+   "sombra": "false",
+   "cor1-claro": "'#ffffff'",
+   "cor2-claro": "'#b9c6d8'",
+   "cor1-escuro": "'#ffffff'",
+   "cor2-escuro": "'#8fa3bf'"
+  },
+  "icones": {
+   "estilo": "'original'",
+   "lancador": "'grade'",
+   "lancador-tamanho": "45",
+   "lancador-cor-propria": "false"
+  }
+ }
+}

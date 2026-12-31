@@ -1,0 +1,61 @@
+{
+ "nome": "Harmonia",
+ "descricao": "Barras flutuantes que acompanham as cores do papel de parede",
+ "formato": 1,
+ "ajustes": {
+  "geral": {
+   "cores-automaticas": "true",
+   "cores-automaticas-barras": "true",
+   "cores-automaticas-linhas": "true"
+  },
+  "topo": {
+   "largura-automatica": "false",
+   "largura": "96",
+   "altura": "36",
+   "margem": "8",
+   "raio": "18",
+   "opacidade": "55",
+   "desfoque": "45",
+   "fundo-claro": "'#f4f5f7'",
+   "texto-claro": "'#1f2328'",
+   "fundo-escuro": "'#1c1e24'",
+   "texto-escuro": "'#ffffff'"
+  },
+  "dock": {
+   "largura-automatica": "true",
+   "largura": "70",
+   "altura": "56",
+   "margem": "10",
+   "raio": "20",
+   "opacidade": "55",
+   "desfoque": "45",
+   "fundo-claro": "'#f4f5f7'",
+   "texto-claro": "'#1f2328'",
+   "fundo-escuro": "'#1c1e24'",
+   "texto-escuro": "'#ffffff'"
+  },
+  "linhas": {
+   "contorno": "true",
+   "contorno-espessura": "2",
+   "separador-lancador": "true",
+   "separador-abertos": "true",
+   "separador-estado": "true",
+   "separador-espessura": "1",
+   "gradiente": "true",
+   "angulo": "0",
+   "opacidade": "90",
+   "translucidez": "0",
+   "sombra": "false",
+   "cor1-claro": "'#e0701a'",
+   "cor2-claro": "'#c2255c'",
+   "cor1-escuro": "'#ffb347'",
+   "cor2-escuro": "'#ff4d4d'"
+  },
+  "icones": {
+   "estilo": "'original'",
+   "lancador": "'orbita'",
+   "lancador-tamanho": "45",
+   "lancador-cor-propria": "false"
+  }
+ }
+}
