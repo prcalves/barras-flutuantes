@@ -1,0 +1,11 @@
+{
+  "uuid": "barras-flutuantes@prcalves.github.io",
+  "name": "Barras flutuantes",
+  "description": "Floating top bar and dock, each with its own width, height, position, corners, transparency, blur and colors. Includes dock outline and separators, icon zoom, window previews, auto-hide, wallpaper-based colors, and profiles you can export.\n\n* The interface is in Brazilian Portuguese.\n* While active, it turns off Ubuntu Dock and Transparent Top Bar, which control the same bars, and turns them back on when disabled.\n* Exporting and importing profiles runs the \"tar\" program.\n* The code was written by an AI assistant (Claude), at the author's request.",
+  "url": "https://github.com/prcalves/barras-flutuantes",
+  "shell-version": [
+    "51"
+  ],
+  "settings-schema": "org.gnome.shell.extensions.barras-flutuantes",
+  "version-name": "1.5"
+}
