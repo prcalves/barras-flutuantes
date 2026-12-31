@@ -1,0 +1,73 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.barras-flutuantes.dock" path="/org/gnome/shell/extensions/barras-flutuantes/dock/">
+    <key name="largura-automatica" type="b">
+      <default>true</default>
+      <summary>Ajustar a largura ao conteúdo</summary>
+    </key>
+    <key name="largura" type="i">
+      <range min="10" max="100" />
+      <default>70</default>
+      <summary>Largura em % da tela</summary>
+    </key>
+    <key name="altura" type="i">
+      <range min="24" max="96" />
+      <default>56</default>
+      <summary>Altura em pixels</summary>
+    </key>
+    <key name="margem" type="i">
+      <range min="0" max="80" />
+      <default>10</default>
+      <summary>Distância da borda da tela</summary>
+    </key>
+    <key name="posicao" type="i">
+      <range min="0" max="100" />
+      <default>50</default>
+      <summary>Posição horizontal: 0 esquerda, 100 direita</summary>
+    </key>
+    <key name="raio" type="i">
+      <range min="0" max="48" />
+      <default>18</default>
+      <summary>Raio dos cantos</summary>
+    </key>
+    <key name="opacidade" type="i">
+      <range min="0" max="100" />
+      <default>60</default>
+      <summary>Opacidade do fundo em %</summary>
+    </key>
+    <key name="desfoque" type="i">
+      <range min="0" max="100" />
+      <default>40</default>
+      <summary>Intensidade do desfoque do papel de parede</summary>
+    </key>
+    <key name="reservar-espaco" type="b">
+      <default>true</default>
+      <summary>Janelas maximizadas não cobrem a barra</summary>
+    </key>
+    <key name="esconder" type="s">
+      <choices>
+        <choice value="nunca" />
+        <choice value="janelas" />
+        <choice value="sempre" />
+      </choices>
+      <default>'nunca'</default>
+      <summary>Quando a barra se esconde sozinha</summary>
+    </key>
+    <key name="fundo-claro" type="s">
+      <default>'#f4f5f7'</default>
+      <summary>Fundo no tema claro</summary>
+    </key>
+    <key name="texto-claro" type="s">
+      <default>'#1f2328'</default>
+      <summary>Texto no tema claro</summary>
+    </key>
+    <key name="fundo-escuro" type="s">
+      <default>'#1c1e24'</default>
+      <summary>Fundo no tema escuro</summary>
+    </key>
+    <key name="texto-escuro" type="s">
+      <default>'#ffffff'</default>
+      <summary>Texto no tema escuro</summary>
+    </key>
+  </schema>
+</schemalist>

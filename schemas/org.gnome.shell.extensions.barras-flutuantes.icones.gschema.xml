@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.barras-flutuantes.icones" path="/org/gnome/shell/extensions/barras-flutuantes/icones/">
+    <key name="tema" type="s">
+      <default>''</default>
+      <summary>Tema de ícones da dock; vazio segue o sistema</summary>
+    </key>
+    <key name="estilo" type="s">
+      <choices>
+        <choice value="original" />
+        <choice value="cinza" />
+        <choice value="cor" />
+      </choices>
+      <default>'original'</default>
+      <summary>Aparência dos ícones</summary>
+    </key>
+    <key name="estilo-cor" type="s">
+      <default>'#ff9a3c'</default>
+      <summary>Cor do estilo de cor única</summary>
+    </key>
+    <key name="lancador" type="s">
+      <choices>
+        <choice value="grade" />
+        <choice value="quadrados" />
+        <choice value="mosaico" />
+        <choice value="linhas" />
+        <choice value="hexagono" />
+        <choice value="orbita" />
+        <choice value="estrela" />
+        <choice value="foguete" />
+        <choice value="ubuntu" />
+        <choice value="tema" />
+        <choice value="arquivo" />
+      </choices>
+      <default>'grade'</default>
+      <summary>Ícone do lançador</summary>
+    </key>
+    <key name="lancador-arquivo" type="s">
+      <default>''</default>
+      <summary>Imagem própria do lançador</summary>
+    </key>
+    <key name="lancador-tamanho" type="i">
+      <range min="20" max="90" />
+      <default>45</default>
+      <summary>Tamanho do lançador em % da altura</summary>
+    </key>
+    <key name="lancador-cor-propria" type="b">
+      <default>false</default>
+      <summary>Usar cor própria no lançador</summary>
+    </key>
+    <key name="lancador-cor" type="s">
+      <default>'#ff9a3c'</default>
+      <summary>Cor do lançador</summary>
+    </key>
+  </schema>
+</schemalist>

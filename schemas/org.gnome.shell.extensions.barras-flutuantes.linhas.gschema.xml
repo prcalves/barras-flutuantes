@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.barras-flutuantes.linhas" path="/org/gnome/shell/extensions/barras-flutuantes/linhas/">
+    <key name="contorno" type="b">
+      <default>true</default>
+      <summary>Linha em volta da dock</summary>
+    </key>
+    <key name="contorno-espessura" type="i">
+      <range min="1" max="12" />
+      <default>2</default>
+      <summary>Espessura do contorno</summary>
+    </key>
+    <key name="separador-lancador" type="b">
+      <default>true</default>
+      <summary>Linha depois do lançador</summary>
+    </key>
+    <key name="separador-abertos" type="b">
+      <default>true</default>
+      <summary>Linha entre fixados e abertos</summary>
+    </key>
+    <key name="separador-estado" type="b">
+      <default>true</default>
+      <summary>Linha antes do relógio e do sistema</summary>
+    </key>
+    <key name="separador-espessura" type="i">
+      <range min="1" max="12" />
+      <default>2</default>
+      <summary>Espessura dos separadores</summary>
+    </key>
+    <key name="separador-altura" type="i">
+      <range min="10" max="100" />
+      <default>55</default>
+      <summary>Altura dos separadores em %</summary>
+    </key>
+    <key name="gradiente" type="b">
+      <default>true</default>
+      <summary>Usar as duas cores</summary>
+    </key>
+    <key name="angulo" type="i">
+      <range min="0" max="360" />
+      <default>0</default>
+      <summary>Direção do gradiente em graus</summary>
+    </key>
+    <key name="cor1-claro" type="s">
+      <default>'#e0701a'</default>
+      <summary>Cor 1 no tema claro</summary>
+    </key>
+    <key name="cor2-claro" type="s">
+      <default>'#c2255c'</default>
+      <summary>Cor 2 no tema claro</summary>
+    </key>
+    <key name="cor1-escuro" type="s">
+      <default>'#ffb347'</default>
+      <summary>Cor 1 no tema escuro</summary>
+    </key>
+    <key name="cor2-escuro" type="s">
+      <default>'#ff4d4d'</default>
+      <summary>Cor 2 no tema escuro</summary>
+    </key>
+    <key name="opacidade" type="i">
+      <range min="0" max="100" />
+      <default>85</default>
+      <summary>Opacidade das linhas em %</summary>
+    </key>
+    <key name="translucidez" type="i">
+      <range min="0" max="100" />
+      <default>0</default>
+      <summary>Esfumado das linhas</summary>
+    </key>
+    <key name="sombra" type="b">
+      <default>true</default>
+      <summary>Sombra nas linhas</summary>
+    </key>
+    <key name="sombra-tamanho" type="i">
+      <range min="1" max="24" />
+      <default>6</default>
+      <summary>Tamanho da sombra</summary>
+    </key>
+    <key name="sombra-opacidade" type="i">
+      <range min="0" max="100" />
+      <default>40</default>
+      <summary>Opacidade da sombra em %</summary>
+    </key>
+    <key name="sombra-cor" type="s">
+      <default>'#000000'</default>
+      <summary>Cor da sombra</summary>
+    </key>
+  </schema>
+</schemalist>

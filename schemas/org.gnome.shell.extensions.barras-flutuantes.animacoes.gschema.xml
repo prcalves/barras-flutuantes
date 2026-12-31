@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.barras-flutuantes.animacoes" path="/org/gnome/shell/extensions/barras-flutuantes/animacoes/">
+    <key name="crescer" type="b">
+      <default>true</default>
+      <summary>Ícones crescem ao passar o ponteiro</summary>
+    </key>
+    <key name="crescer-tamanho" type="i">
+      <range min="105" max="180" />
+      <default>145</default>
+      <summary>Tamanho do ícone sob o ponteiro em %</summary>
+    </key>
+    <key name="crescer-vizinhos" type="b">
+      <default>true</default>
+      <summary>Os ícones vizinhos também crescem</summary>
+    </key>
+    <key name="previa" type="b">
+      <default>true</default>
+      <summary>Mostrar prévia das janelas</summary>
+    </key>
+    <key name="previa-tamanho" type="i">
+      <range min="120" max="400" />
+      <default>220</default>
+      <summary>Largura de cada miniatura</summary>
+    </key>
+    <key name="previa-espera" type="i">
+      <range min="100" max="1500" />
+      <default>350</default>
+      <summary>Tempo em ms até a prévia aparecer</summary>
+    </key>
+    <key name="esconder-duracao" type="i">
+      <range min="80" max="800" />
+      <default>220</default>
+      <summary>Duração em ms do movimento das barras</summary>
+    </key>
+    <key name="esconder-espera" type="i">
+      <range min="100" max="3000" />
+      <default>500</default>
+      <summary>Tempo em ms até a barra se esconder</summary>
+    </key>
+  </schema>
+</schemalist>

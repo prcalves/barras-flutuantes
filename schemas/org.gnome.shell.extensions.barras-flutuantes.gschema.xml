@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.barras-flutuantes" path="/org/gnome/shell/extensions/barras-flutuantes/">
+    <key name="tema" type="s">
+      <choices>
+        <choice value="sistema" />
+        <choice value="claro" />
+        <choice value="escuro" />
+      </choices>
+      <default>'sistema'</default>
+      <summary>Tema das barras</summary>
+    </key>
+    <key name="relogio" type="s">
+      <choices>
+        <choice value="topo" />
+        <choice value="dock" />
+      </choices>
+      <default>'topo'</default>
+      <summary>Barra do relógio</summary>
+    </key>
+    <key name="sistema" type="s">
+      <choices>
+        <choice value="topo" />
+        <choice value="dock" />
+      </choices>
+      <default>'topo'</default>
+      <summary>Barra de rede, som e bateria</summary>
+    </key>
+    <key name="areas" type="s">
+      <choices>
+        <choice value="topo" />
+        <choice value="dock" />
+      </choices>
+      <default>'topo'</default>
+      <summary>Barra das áreas de trabalho</summary>
+    </key>
+    <key name="cores-automaticas" type="b">
+      <default>false</default>
+      <summary>Combinar as cores com o papel de parede</summary>
+    </key>
+    <key name="cores-automaticas-barras" type="b">
+      <default>true</default>
+      <summary>Cores automáticas no fundo e no texto das barras</summary>
+    </key>
+    <key name="cores-automaticas-linhas" type="b">
+      <default>true</default>
+      <summary>Cores automáticas nas linhas</summary>
+    </key>
+    <key name="extensoes-pausadas" type="as">
+      <default>[]</default>
+      <summary>Extensões desligadas por conflito</summary>
+    </key>
+  </schema>
+</schemalist>
